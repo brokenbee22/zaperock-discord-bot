@@ -1,0 +1,11 @@
+# Core
+discord.py>=2.3.2
+aiohttp>=3.9.0
+
+# Music
+yt-dlp>=2024.1.1
+PyNaCl>=1.5.0
+async-timeout>=4.0.3
+
+# Optional: faster JSON
+ujson>=5.9.0

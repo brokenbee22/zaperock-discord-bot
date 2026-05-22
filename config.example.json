@@ -1,0 +1,29 @@
+{
+  "token": "YOUR_BOT_TOKEN_HERE",
+  "prefix": "!",
+  "guild_id": 123456789012345678,
+
+  "steam_api_key": "YOUR_STEAM_API_KEY",
+  "tracker_api_key": "YOUR_TRACKER_GG_API_KEY",
+
+  "ticket_category_id": null,
+  "ticket_log_channel_id": null,
+  "mod_log_channel_id": null,
+  "welcome_channel_id": null,
+
+  "xp_per_message": 10,
+  "xp_cooldown_seconds": 60,
+  "level_up_channel_id": null,
+
+  "dj_role_name": "DJ",
+  "mod_role_name": "Moderator",
+  "admin_role_name": "Admin",
+
+  "self_roles": [
+    {"emoji": "🎮", "role_name": "PC Gamer", "description": "Into PC Gaming"},
+    {"emoji": "🎯", "role_name": "FPS Fan",  "description": "FPS enjoyer"},
+    {"emoji": "🏆", "role_name": "Competitive","description": "Competitive player"},
+    {"emoji": "🎵", "role_name": "Music",     "description": "Loves the music bot"},
+    {"emoji": "📢", "role_name": "Announcements","description": "Get ping on announcements"}
+  ]
+}
